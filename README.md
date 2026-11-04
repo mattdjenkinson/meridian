@@ -7,6 +7,7 @@ A small macOS 27 menu bar app for keeping an eye on other time zones.
   "plan ahead" slider that shifts all times ±12 hours.
 - Add cities from the popover (⌘N) or Settings (⌘,). Rename them, set the short
   code, toggle them in the menu bar, and drag to reorder.
+- Liquid Glass app icon in `Resources/Meridian.icon` (open it in Icon Composer to tweak).
 - 12/24-hour, seconds, launch at login, and eight accent colours from 2026–27
   colour forecasts (Luminous Blue, WGSN × Coloro Colour of the Year 2027, by default).
 

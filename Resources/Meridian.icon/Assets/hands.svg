@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <g stroke="#14288F" stroke-linecap="round" fill="none">
+    <!-- 10:10 — hour hand towards 10, minute hand towards 2 -->
+    <path d="M512 512 L374 432" stroke-width="54"/>
+    <path d="M512 512 L702 402" stroke-width="40"/>
+  </g>
+  <circle cx="512" cy="512" r="40" fill="#72E3AD"/>
+</svg>

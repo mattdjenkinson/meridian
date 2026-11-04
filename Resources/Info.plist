@@ -8,6 +8,10 @@
     <string>Meridian</string>
     <key>CFBundleExecutable</key>
     <string>Meridian</string>
+    <key>CFBundleIconFile</key>
+    <string>Meridian</string>
+    <key>CFBundleIconName</key>
+    <string>Meridian</string>
     <key>CFBundleIdentifier</key>
     <string>app.meridian.Meridian</string>
     <key>CFBundleInfoDictionaryVersion</key>
